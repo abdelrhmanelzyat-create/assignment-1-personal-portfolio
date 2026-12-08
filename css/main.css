@@ -1,0 +1,35 @@
+
+body{
+background-color: aqua;
+text-align: center;
+}
+.profile{
+    width: 150px;
+    border-radius: 50%;
+}
+h1{
+    color: darkblue;
+    text-align: center;
+}
+h2{
+    color: darkblue;
+    text-align: center;
+}
+a{
+    color: darkblue;
+}
+p{
+    color: black;
+}
+.btn{
+color: aliceblue;
+background-color: darkblue;
+padding: 5px 10px;
+margin: 5px;
+}
+.box{
+
+    background-color: aliceblue;
+    width: 60%;
+    margin: 20px auto;
+}
